@@ -1,0 +1,349 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loviii's Little Corner ♡</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* { box-sizing: border-box; scroll-behavior: smooth; }
+
+:root {
+  --pink: #f2b8cf;
+  --purple: #d9c9f0;
+  --mint: #d5eee2;
+  --text: #594e63;
+}
+
+body {
+  margin: 0;
+  font-family: 'Nunito', sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 10% 10%, #fff0f6, transparent 35%),
+    radial-gradient(circle at 90% 40%, #f1edff, transparent 35%),
+    #fffdfb;
+  cursor: none;
+}
+
+a, button { cursor: none; text-decoration: none; color: inherit; }
+
+.cursor {
+  position: fixed;
+  z-index: 999;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  font-size: 25px;
+  color: #d987ad;
+}
+
+nav {
+  max-width: 1050px;
+  margin: auto;
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font: 600 27px 'Fredoka';
+  color: #c783a5;
+}
+
+nav .links { display: flex; gap: 22px; font-size: 14px; }
+nav a:hover { color: #d987ad; }
+
+.hero {
+  min-height: 540px;
+  max-width: 1050px;
+  margin: auto;
+  padding: 80px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+}
+
+.eyebrow {
+  color: #bd89a8;
+  letter-spacing: 2px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+h1, h2, h3 { font-family: 'Fredoka', sans-serif; }
+
+h1 { font-size: clamp(55px, 8vw, 85px); margin: 15px 0; }
+h1 span, h2 span { color: #d987ad; }
+
+.hero p { line-height: 1.9; color: #92869a; }
+
+.button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 13px 22px;
+  border-radius: 30px;
+  color: white;
+  background: linear-gradient(120deg, #e9a9c5, #c9b4e7);
+  box-shadow: 0 8px 20px #e8c8dc;
+  font-weight: 800;
+}
+
+.profile {
+  width: 270px;
+  padding: 30px;
+  text-align: center;
+  background: white;
+  border-radius: 30px;
+  box-shadow: 0 15px 45px #e8dce8;
+  transform: rotate(3deg);
+}
+
+.avatar {
+  margin: 20px auto;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #f5c6d9, #d9c9f0, #d5eee2);
+  color: white;
+  font: 600 55px 'Fredoka';
+}
+
+.profile p { font-size: 13px; }
+
+.section {
+  max-width: 900px;
+  margin: auto;
+  padding: 65px 25px;
+}
+
+.section h2 {
+  font-size: 42px;
+  margin: 10px 0 25px;
+}
+
+.about-card {
+  padding: 35px;
+  border-radius: 25px;
+  background: linear-gradient(120deg, #fff0f5, #f2edff, #effaf4);
+  line-height: 1.9;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.card {
+  padding: 22px;
+  background: white;
+  border: 1px solid #f1e6ef;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px #eadfe9;
+  transition: .25s;
+}
+
+.card:hover { transform: translateY(-5px); }
+
+.card h3 { margin: 8px 0; }
+.card p { color: #978a9c; font-size: 13px; line-height: 1.7; }
+
+.social {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.social .emoji { font-size: 27px; }
+.social small { display: block; color: #a99bab; margin-top: 4px; }
+
+.favorite { background: #fff5f8; }
+
+footer {
+  padding: 35px 20px;
+  text-align: center;
+  color: #ae96a8;
+  font-size: 13px;
+}
+
+.sparkle {
+  position: fixed;
+  pointer-events: none;
+  color: #d99cbd;
+  animation: float 4s infinite ease-in-out;
+}
+
+@keyframes float {
+  0%, 100% { opacity: .2; transform: translateY(0); }
+  50% { opacity: .8; transform: translateY(-12px); }
+}
+
+@media (max-width: 650px) {
+  body, a, button { cursor: auto; }
+  .cursor { display: none; }
+  nav { flex-wrap: wrap; gap: 15px; }
+  nav .links { width: 100%; justify-content: space-between; gap: 8px; font-size: 12px; }
+  .hero { flex-direction: column; text-align: center; padding-top: 50px; }
+  .profile { margin-top: 20px; }
+  .grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="cursor" id="cursor">♡</div>
+
+<nav>
+  <a class="logo" href="#home">loviii ♡</a>
+  <div class="links">
+    <a href="#about">About</a>
+    <a href="#socials">Socials</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="#favorites">Favorites</a>
+  </div>
+</nav>
+
+<main>
+<section class="hero" id="home">
+  <div>
+    <div class="eyebrow">✦ WELCOME TO MY LITTLE WORLD ✦</div>
+    <h1>Hi, I'm <span>Loviii!</span></h1>
+    <p>
+      Just a girl with big dreams, little hobbies,<br>
+      and endless stories to tell. ♡
+    </p>
+    <a class="button" href="#about">Get to know me ↓</a>
+  </div>
+
+  <div class="profile">
+    <div class="eyebrow">✿ LITTLE INTRODUCTION</div>
+    <div class="avatar">L♡</div>
+    <h2>Loviii's Space</h2>
+    <p>Soft heart, curious mind ✧</p>
+    <p>♡ Gamer · Dreamer · Creative ♡</p>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="eyebrow">01 / THE PERSON BEHIND THE SCREEN</div>
+  <h2>A little <span>About Me</span></h2>
+  <div class="about-card">
+    <h3>Hey there! ♡</h3>
+    <p>
+      Hello! I'm Loviii. Welcome to my personal corner
+      of the internet! I love games, technology,
+      creative projects, music, and discovering new things.
+    </p>
+    <p>
+      This is a little place where I share my interests,
+      favorite things, and pieces of my world.
+      Stay a while! ✿
+    </p>
+  </div>
+</section>
+
+<section class="section" id="socials">
+  <div class="eyebrow">02 / LET'S KEEP IN TOUCH</div>
+  <h2>Find me <span>around</span></h2>
+  <div class="grid">
+
+    <a class="card social" href="https://www.instagram.com/lovitsukiimut10//" target="_blank">
+      <span class="emoji">📸</span>
+      <div><h3>Instagram</h3><small>@lovitsukiimut10</small></div>
+    </a>
+
+    <a class="card social" href="https://www.youtube.com/channel/UC0v2VBYXjMcO1Ac27HTyevQ" target="_blank">
+      <span class="emoji">▶️</span>
+      <div><h3>YouTube</h3><small>ラブツキ</small></div>
+    </a>
+
+    <a class="card social" href="https://www.tiktok.com/@loviyotsukiadellia10" target="_blank">
+      <span class="emoji">🎵</span>
+      <div><h3>TikTok</h3><small>@loviyotsukiadellia10</small></div>
+    </a>
+
+    <a class="card social" href="https://open.spotify.com/user/31izfsvkrypcvoq4rooh7ad3eue4" target="_blank">
+      <span class="emoji">🎧</span>
+      <div><h3>Spotify</h3><small>My playlists</small></div>
+    </a>
+
+    <a class="card social" href="https://www.roblox.com/users/4421728972/profile" target="_blank">
+      <span class="emoji">🎮</span>
+      <div><h3>Roblox</h3><small>My Roblox profile</small></div>
+    </a>
+
+    <div class="card social">
+      <span class="emoji">🎯</span>
+      <div><h3>Valorant ID</h3><small>Loviii#1010</small></div>
+    </div>
+
+  </div>
+</section>
+
+<section class="section" id="hobbies">
+  <div class="eyebrow">03 / THINGS I ENJOY</div>
+  <h2>My <span>Hobbies</span></h2>
+  <div class="grid">
+    <div class="card"><h3>🎮 Gaming</h3><p>Playing games and having fun with friends.</p></div>
+    <div class="card"><h3>💻 Coding</h3><p>Learning programming and creating websites.</p></div>
+    <div class="card"><h3>🌙 Astronomy</h3><p>Exploring the night sky and the universe.</p></div>
+    <div class="card"><h3>🎨 Creating</h3><p>Making edits and trying creative ideas.</p></div>
+  </div>
+</section>
+
+<section class="section" id="favorites">
+  <div class="eyebrow">04 / LITTLE THINGS THAT MAKE ME HAPPY</div>
+  <h2>Favorite <span>Things</span></h2>
+  <div class="grid">
+    <div class="card favorite"><h3>♡ Favorite aesthetic</h3><p>Pastel colors and cute designs.</p></div>
+    <div class="card favorite"><h3>♫ Favorite activity</h3><p>Listening to music and gaming.</p></div>
+    <div class="card favorite"><h3>✧ Favorite topic</h3><p>Technology, games, and space.</p></div>
+    <div class="card favorite"><h3>☁ Big dream</h3><p>Creating content and exploring the world.</p></div>
+  </div>
+</section>
+
+<section class="section" style="text-align:center">
+  <div class="eyebrow">THANKS FOR STOPPING BY</div>
+  <h2>See you around! <span>♡</span></h2>
+  <p>Sending a little happiness your way.</p>
+  <a class="button" href="#home">Back to top ↑</a>
+</section>
+</main>
+
+<footer>
+  made with ♡ by Loviii<br>
+  © <span id="year"></span> · all the little things
+</footer>
+
+<script>
+const cursor = document.getElementById("cursor");
+
+window.addEventListener("mousemove", function(e) {
+  cursor.style.left = e.clientX + "px";
+  cursor.style.top = e.clientY + "px";
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+// Decorative sparkles
+for (let i = 0; i < 22; i++) {
+  const star = document.createElement("span");
+  star.className = "sparkle";
+  star.textContent = ["✦", "✧", "♡"][i % 3];
+  star.style.left = Math.random() * 100 + "vw";
+  star.style.top = Math.random() * 100 + "vh";
+  star.style.animationDelay = Math.random() * 4 + "s";
+  star.style.fontSize = (10 + Math.random() * 12) + "px";
+  document.body.appendChild(star);
+}
+</script>
+
+</body>
+</html>
